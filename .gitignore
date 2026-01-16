@@ -2,3 +2,5 @@
 .specstory/.what-is-this.md
 
 dist/
+config.bat
+node_modules
